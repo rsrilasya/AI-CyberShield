@@ -1,0 +1,13 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+reports/*.db
+data/raw/KDDTrain+.TXT
+data/raw/KDDTest+.TXT
+
+.pytest_cache/
+.DS_Store
