@@ -309,8 +309,8 @@ elif page == "Threat Scanner":
                 data = prepare_upload(upload)
 
             elif use_sample:
-            sample_path = ROOT / "data" / "processed" / "demo_sample.csv"
-            data = pd.read_csv(sample_path)
+                sample_path = ROOT / "data" / "processed" / "demo_sample.csv"
+                data = pd.read_csv(sample_path)
 
             else:
             st.error("Upload a dataset or select the sample dataset.")
