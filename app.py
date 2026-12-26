@@ -313,8 +313,8 @@ elif page == "Threat Scanner":
                 data = pd.read_csv(sample_path)
 
             else:
-            st.error("Upload a dataset or select the sample dataset.")
-            st.stop()
+                st.error("Upload a dataset or select the sample dataset.")
+                st.stop()
 
             with st.spinner("Analysing network traffic..."):
                 results = detect_threats(data)
